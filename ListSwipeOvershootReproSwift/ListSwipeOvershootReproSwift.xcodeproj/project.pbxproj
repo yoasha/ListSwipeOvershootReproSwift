@@ -1,0 +1,203 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B207EFA82E55FF31009F187D /* SingleFileToggleRepro.swift in Sources */ = {isa = PBXBuildFile; fileRef = B207EFA72E55FF2C009F187D /* SingleFileToggleRepro.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B207EFA72E55FF2C009F187D /* SingleFileToggleRepro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleFileToggleRepro.swift; sourceTree = "<group>"; };
+		PROD /* ListSwipeOvershootReproSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ListSwipeOvershootReproSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		REF_INFO /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PHASE_FRAMEWORKS /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		MAINGROUP = {
+			isa = PBXGroup;
+			children = (
+				SRCGROUP /* ListSwipeOvershootReproSwift */,
+				PRODUCTS /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		PRODUCTS /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PROD /* ListSwipeOvershootReproSwift.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		SRCGROUP /* ListSwipeOvershootReproSwift */ = {
+			isa = PBXGroup;
+			children = (
+				B207EFA72E55FF2C009F187D /* SingleFileToggleRepro.swift */,
+				REF_INFO /* Info.plist */,
+			);
+			path = ListSwipeOvershootReproSwift;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TARGET /* ListSwipeOvershootReproSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CONFLIST_TGT /* Build configuration list for PBXNativeTarget "ListSwipeOvershootReproSwift" */;
+			buildPhases = (
+				PHASE_SOURCES /* Sources */,
+				PHASE_FRAMEWORKS /* Frameworks */,
+				PHASE_RESOURCES /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ListSwipeOvershootReproSwift;
+			productName = ListSwipeOvershootReproSwift;
+			productReference = PROD /* ListSwipeOvershootReproSwift.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJECT /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1510;
+			};
+			buildConfigurationList = CONFLIST_PROJ /* Build configuration list for PBXProject "ListSwipeOvershootReproSwift" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = MAINGROUP;
+			productRefGroup = PRODUCTS /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TARGET /* ListSwipeOvershootReproSwift */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PHASE_RESOURCES /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PHASE_SOURCES /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B207EFA82E55FF31009F187D /* SingleFileToggleRepro.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		PROJ_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Debug;
+		};
+		PROJ_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Release;
+		};
+		TGT_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = ListSwipeOvershootReproSwift/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen = "";
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ListSwipeOvershootReproSwift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		TGT_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = ListSwipeOvershootReproSwift/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen = "";
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ListSwipeOvershootReproSwift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CONFLIST_PROJ /* Build configuration list for PBXProject "ListSwipeOvershootReproSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PROJ_DEBUG /* Debug */,
+				PROJ_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CONFLIST_TGT /* Build configuration list for PBXNativeTarget "ListSwipeOvershootReproSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				TGT_DEBUG /* Debug */,
+				TGT_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PROJECT /* Project object */;
+}
